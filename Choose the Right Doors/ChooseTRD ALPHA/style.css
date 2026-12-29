@@ -1,0 +1,45 @@
+#title {
+    width: 450px;
+    margin: 0 auto;
+    text-align: center;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: bolder;
+    font-size: 35px;
+    border: 5px ridge gray;
+    background-color: #faf9eb;
+    color: #2c5e62;
+}
+#doors {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.door {
+    display: flex;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 165px;
+    height: 340px;
+    border: 2px solid gray;
+    justify-content: center;
+    align-items: center;
+    font-weight: lighter;
+    font-size: 40px;
+    color: #ff7e7e;
+    background-color: #ffdd81;
+}
+
+#start {
+    width: 125px;
+    height: 60px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: bolder;
+    font-size: 35px;
+    border: 5px ridge gray;
+    background-color: #cefff3;
+    color: #2c5e62;
+}

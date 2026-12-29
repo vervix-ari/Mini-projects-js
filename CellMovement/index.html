@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Cell Movement</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="title-project">
+        <h1>CellMovement</h1>
+    </div>
+
+    <div id="map"></div>
+    <template id="row-template">
+        <div class="row-cell">
+        </div>
+    </template>
+    <template id="cell-template">
+        <div class="cell">
+        </div>
+    </template>
+
+    <div id="buttons-movement">
+        <div id="row-one">
+            <div id="move-up" class="button-movement">⇑</div>
+        </div>
+        <div id="row-two">
+            <div id="move-left" class="button-movement">⇐</div>
+            <div id="move-down" class="button-movement">⇓</div>
+            <div id="move-right" class="button-movement">⇒</div>
+        </div>
+        <div id="button-restart">
+            <button>Restart</button>
+        </div>
+        <p class="coo">x:</p>
+        <p class="coo">y:</p>
+    </div>
+</body>
+</html>

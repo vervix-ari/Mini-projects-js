@@ -1,0 +1,59 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+
+#title-project {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto;
+    border: 2px solid;
+    width: 300px;
+    height: 50px;
+
+}
+
+#title-project > h1 {
+    margin: 0;
+}
+
+#map {
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+
+.cell {
+    border: 2px solid;
+    width: 40px;
+    height: 40px;
+}
+
+.row-cell {
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+#buttons-movement > #row-one,
+#buttons-movement > #row-two{
+    display: flex;
+    justify-content: center;
+}
+.button-movement{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border: 2px solid gray;
+    margin: 2px;
+    font-weight: bold;
+    font-size: 30px;
+    color: white;
+    background-color: #1c3a3c;
+}
+#button-restart {
+    margin: 15px;
+    display: flex;
+    justify-content: center;
+}
