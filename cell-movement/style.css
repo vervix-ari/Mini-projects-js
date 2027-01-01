@@ -1,5 +1,6 @@
 body {
     font-family: 'Open Sans', sans-serif;
+    background-color: #eef8e8;
 }
 
 #title-project {
@@ -10,6 +11,7 @@ body {
     border: 2px solid;
     width: 300px;
     height: 50px;
+    background-color: white;
 
 }
 
@@ -27,6 +29,7 @@ body {
     border: 2px solid;
     width: 40px;
     height: 40px;
+    background-color: white;
 }
 
 .row-cell {
@@ -52,8 +55,20 @@ body {
     color: white;
     background-color: #1c3a3c;
 }
+
 #button-restart {
     margin: 15px;
     display: flex;
     justify-content: center;
 }
+
+#coordinates {
+    font-family: Bahnschrift;
+    text-align: center;
+    width: 50px;
+    border: 1px solid gray;
+    padding: 5px;
+    background-color: #141c3a;
+    color: #cccccc;
+}
+
